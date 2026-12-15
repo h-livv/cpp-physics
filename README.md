@@ -2,17 +2,19 @@
 
 A single repository for learning C++ by implementing physics simulations from scratch.
 
+> **Status:** Dormant (Dec 2026). Output: archived learning exercises (bouncing ball, 3-body), a 3D N-body solver, and a Boris pusher in a constant magnetic field. Not under active development.
+
 ## Projects
 
 | Directory | Topic | Status |
 |-----------|-------|--------|
-| [`n-body/`](n-body/) | 3D gravitational N-body simulation | Active |
-| [`accelerator/`](accelerator/) | Charged-particle motion and accelerator beam dynamics | Active |
+| [`n-body/`](n-body/) | 3D gravitational N-body simulation | Dormant |
+| [`accelerator/`](accelerator/) | Charged-particle motion and accelerator beam dynamics | Dormant |
 | [`archived/`](archived/) | Earlier exercises: bouncing ball, 3-body problem | Archived |
 
 ### 3D Gravitational N-body Simulation
 
-A 3D simulation of particles that interact through mutual gravitational attraction. The goal is a general, optimized N-body solver.
+A 3D simulation of particles that interact through mutual gravitational attraction.
 
 ![N-body simulation](n-body/n-body.png)
 
@@ -44,14 +46,3 @@ g++ -std=c++23 accelerator.cpp -o accelerator
 ./accelerator
 python plot.py path.csv
 ```
-
-## Planned
-
-N-body:
-- Symplectic integrators
-- Optimization algorithms to make it scale to larger N
-- Exploration of the Fast Multipole Method
-
-Accelerator:
-- More complex electromagnetic fields
-- Charged-particle beam dynamics and beamline simulations
